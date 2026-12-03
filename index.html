@@ -79,13 +79,7 @@ text-align: center;
 padding: 15px;
 }
 
-@media print {
-nav,
-button,
-footer {
-display: none;
-}
-}
+
 </style>
 </head>
 
@@ -102,7 +96,7 @@ display: none;
 
 <!-- HOME PAGE -->
 <section id="home" class="page">
-<h1>Your Name</h1>
+<h1>S Vinod</h1>
 <p>B.Tech Computer Science Student</p>
 <p>Welcome to my website. Here you can view my resume and bio-data.</p>
 <a class="btn" href="#resume">View Resume</a>
@@ -136,15 +130,15 @@ display: none;
 </tr>
 <tr>
 <td>Class XII</td>
-<td>Narendra P.U</td>
+<td>Narendra P.U Colloge</td>
 <td>2024</td>
-<td>80%</td>
+<td>77%</td>
 </tr>
 <tr>
 <td>Class X</td>
 <td>ST. Philomena High School</td>
 <td>2022</td>
-<td>85%</td>
+<td>82%</td>
 </tr>
 </table>
 </div>
@@ -161,7 +155,7 @@ display: none;
 <h2>Projects</h2>
 <div class="content">
 <ul>
-<li><b>Personal Website:</b> A three-page site using HTML, CSS and jQuery.</li>
+<li><b>Soil Texture Classification Web App:</b> Built an interactive web application using Python and Streamlit, leveraging machine learning to predict sand, silt, and clay compositions from user inputs.</li>
 </ul>
 </div>
 
@@ -175,14 +169,6 @@ display: none;
 <tr>
 <th>Full Name</th>
 <td>S Vinod</td>
-</tr>
-<tr>
-<th>Father's Name</th>
-<td>Father's Name</td>
-</tr>
-<tr>
-<th>Mother's Name</th>
-<td>Mother's Name</td>
 </tr>
 <tr>
 <th>Date of Birth</th>
@@ -206,7 +192,23 @@ display: none;
 </tr>
 <tr>
 <th>Address</th>
-<td>Puttur</td>
+<td>Thenkila Puttur, 574201</td>
+</tr>
+<tr>
+<th>Email</th>
+<td>vinod@example.com</td>
+</tr>
+<tr>
+<th>Mobile Number</th>
+<td>+91 87625 24534</td>
+</tr>
+<tr>
+<th>Educational Qualification</th>
+<td>B.Tech (CSE), pursuing</td>
+</tr>
+<tr>
+<th>Strengths</th>
+<td>Hardworking, Quick Learner, Team Player</td>
 </tr>
 </table>
 
@@ -217,14 +219,13 @@ display: none;
 
 </main>
 
-<footer>&copy; 2026 Your Name</footer>
+<footer>&copy; 2026 S Vinod</footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 
 <script>
 $(document).ready(function () {
 
-// Show only the selected page
 function showPage() {
 var page = location.hash || "#home";
 $(".page").hide();
@@ -236,12 +237,10 @@ $('nav a[href="' + page + '"]').addClass("active");
 $(window).on("hashchange", showPage);
 showPage();
 
-// Show or hide a resume section
 $("h2").click(function () {
 $(this).next(".content").slideToggle();
 });
 
-// Print button
 $(".print").click(function () {
 window.print();
 });
